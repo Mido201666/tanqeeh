@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tanqeeh"
+version = "0.1.0"
+description = "Lightweight Arabic text normalization: tashkeel, tatweel, alef/yaa, digits, PDF glyphs, slugs."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Mohammed Ali" }]
+requires-python = ">=3.8"
+dependencies = []
+keywords = ["arabic", "nlp", "normalization", "tashkeel", "slugify", "text"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Natural Language :: Arabic",
+    "Topic :: Text Processing :: Linguistic",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/Mido201666/tanqeeh"
+Issues = "https://github.com/Mido201666/tanqeeh/issues"
+
+[project.scripts]
+tanqeeh = "tanqeeh.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tanqeeh"]
